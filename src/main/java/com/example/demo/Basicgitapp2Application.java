@@ -14,4 +14,9 @@ public class Basicgitapp2Application {
 	public void m1() {
 		System.out.println("method1 changes added...");
 	}
+
+	public void m2() {
+		System.out.println("method2 changes added...");
+	}
+	
 }
