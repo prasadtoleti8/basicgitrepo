@@ -10,4 +10,8 @@ public class Basicgitapp2Application {
 		SpringApplication.run(Basicgitapp2Application.class, args);
 	}
 
+	
+	public void m1() {
+		System.out.println("method1 changes added...");
+	}
 }
